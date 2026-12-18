@@ -1,0 +1,160 @@
+{
+  "seed": 42,
+  "versions": {
+    "python": "3.10.21",
+    "numpy": "2.2.5",
+    "matplotlib": "3.10.9"
+  },
+  "qr_stability": [
+    {
+      "target_condition_number": 100.0,
+      "methods": {
+        "Classical GS": {
+          "orthogonality_error": 1.1087016963485364e-13,
+          "relative_reconstruction_error": 3.086588112736412e-17
+        },
+        "Modified GS": {
+          "orthogonality_error": 1.7566824301181772e-14,
+          "relative_reconstruction_error": 1.1320062905361827e-16
+        },
+        "Library QR": {
+          "orthogonality_error": 1.5404732839304042e-15,
+          "relative_reconstruction_error": 2.8109697361554554e-16
+        }
+      }
+    },
+    {
+      "target_condition_number": 10000.0,
+      "methods": {
+        "Classical GS": {
+          "orthogonality_error": 1.6407231502846097e-10,
+          "relative_reconstruction_error": 1.0086070868740195e-17
+        },
+        "Modified GS": {
+          "orthogonality_error": 5.774394157511719e-13,
+          "relative_reconstruction_error": 1.1232031116002623e-16
+        },
+        "Library QR": {
+          "orthogonality_error": 8.569380550702422e-16,
+          "relative_reconstruction_error": 4.869765318551253e-16
+        }
+      }
+    },
+    {
+      "target_condition_number": 1000000.0,
+      "methods": {
+        "Classical GS": {
+          "orthogonality_error": 1.8350374130591922e-06,
+          "relative_reconstruction_error": 9.658440208792027e-18
+        },
+        "Modified GS": {
+          "orthogonality_error": 3.1742358049237185e-11,
+          "relative_reconstruction_error": 1.0611413358251071e-16
+        },
+        "Library QR": {
+          "orthogonality_error": 9.25360762715994e-16,
+          "relative_reconstruction_error": 4.013739911326717e-16
+        }
+      }
+    },
+    {
+      "target_condition_number": 100000000.0,
+      "methods": {
+        "Classical GS": {
+          "orthogonality_error": 0.024954310272642066,
+          "relative_reconstruction_error": 7.93261808366351e-18
+        },
+        "Modified GS": {
+          "orthogonality_error": 4.023636848578335e-09,
+          "relative_reconstruction_error": 1.2267235044843072e-16
+        },
+        "Library QR": {
+          "orthogonality_error": 1.4034396008293703e-15,
+          "relative_reconstruction_error": 7.392026561611417e-16
+        }
+      }
+    },
+    {
+      "target_condition_number": 10000000000.0,
+      "methods": {
+        "Classical GS": {
+          "orthogonality_error": 1.528037101440763,
+          "relative_reconstruction_error": 6.069690932344078e-18
+        },
+        "Modified GS": {
+          "orthogonality_error": 1.4908580448847499e-06,
+          "relative_reconstruction_error": 9.791130414052438e-17
+        },
+        "Library QR": {
+          "orthogonality_error": 1.1483249569221586e-15,
+          "relative_reconstruction_error": 6.77109876054915e-16
+        }
+      }
+    }
+  ],
+  "eigenvalues": {
+    "power": {
+      "iterations": 50,
+      "eigenvalue": 9.000000000000004,
+      "residual": 8.678468158217888e-10,
+      "converged": true
+    },
+    "hessenberg_relative_similarity_error": 4.2483785921486563e-16,
+    "qr": {
+      "unshifted": {
+        "iterations": 93,
+        "converged": true,
+        "max_absolute_eigenvalue_error": 7.105427357601002e-15
+      },
+      "wilkinson": {
+        "iterations": 14,
+        "converged": true,
+        "max_absolute_eigenvalue_error": 6.217248937900877e-15
+      }
+    }
+  },
+  "newton": {
+    "initial_guess": -4.0,
+    "root": -3.0964123049135193,
+    "status": "converged",
+    "iterations": 4,
+    "residual": 1.1924489173864572e-13
+  },
+  "truncated_svd": [
+    {
+      "rank": 1,
+      "relative_reconstruction_error": 0.306994281372003,
+      "stored_scalar_ratio": 0.020941840277777776
+    },
+    {
+      "rank": 2,
+      "relative_reconstruction_error": 0.2128871012597498,
+      "stored_scalar_ratio": 0.04188368055555555
+    },
+    {
+      "rank": 3,
+      "relative_reconstruction_error": 0.1670465330906718,
+      "stored_scalar_ratio": 0.06282552083333333
+    },
+    {
+      "rank": 4,
+      "relative_reconstruction_error": 0.11078818920356356,
+      "stored_scalar_ratio": 0.0837673611111111
+    },
+    {
+      "rank": 6,
+      "relative_reconstruction_error": 0.030761421834219406,
+      "stored_scalar_ratio": 0.12565104166666666
+    },
+    {
+      "rank": 8,
+      "relative_reconstruction_error": 0.012326620556073234,
+      "stored_scalar_ratio": 0.1675347222222222
+    },
+    {
+      "rank": 12,
+      "relative_reconstruction_error": 0.0005135303274307736,
+      "stored_scalar_ratio": 0.2513020833333333
+    }
+  ]
+}
