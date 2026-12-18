@@ -1,4 +1,4 @@
-# Methods and interview notes
+# Methods and complexity
 
 ## Orthogonalization and similar matrices
 
@@ -25,11 +25,3 @@ The [NumPy SVD](https://numpy.org/doc/stable/reference/generated/numpy.linalg.sv
 | Dense power iteration, $k$ updates | $O(kn^2)$ | $O(n^2+k)$ including the matrix copy and residual history |
 | Explicit symmetric QR iteration | $O(s^3)$ per step for active size $s$ | $O(n^2)$ |
 | Scalar Newton, $k$ updates | $O(k)$ scalar function and derivative evaluations | $O(k)$ for residual history |
-
-## Practice questions
-
-1. Why can $QR$ reconstruct $A$ accurately when $Q^TQ$ is far from the identity?
-2. Walk through a Householder reflector when the first entry of the vector is zero. How does the sign choice prevent cancellation?
-3. Why can power iteration return a small eigenpair residual for an eigenvalue other than the largest in magnitude? Construct a starting vector that demonstrates it.
-4. Explain the similarity transformation behind shifted QR. Why do iteration counts alone give an incomplete measure of runtime?
-5. Why does the Frobenius error of a truncated SVD depend on the discarded singular values? How would you verify that relationship numerically?
